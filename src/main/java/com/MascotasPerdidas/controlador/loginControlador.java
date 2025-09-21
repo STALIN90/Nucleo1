@@ -1,0 +1,16 @@
+package com.MascotasPerdidas.controlador;
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.GetMapping;
+
+@Controller
+public class loginControlador {
+    @GetMapping("/login")
+    public String showLoginPage() {
+        return "login";
+    }
+
+    @GetMapping("/home")
+    public String homePage() {
+        return "bienvenida";
+    }
+}
